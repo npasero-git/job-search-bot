@@ -1,0 +1,30 @@
+{
+  "setup_reviewed": false,
+  "timezone": "UTC",
+  "profile": {
+    "summary": "{{YOUR_FACTUAL_SUMMARY}}",
+    "evidence": ["{{SUPPORTED_EXPERIENCE_AND_SCOPE}}"],
+    "gaps": [],
+    "resume_variants": ["Primary"]
+  },
+  "titles": {
+    "include": ["Product Manager", "Product Management"],
+    "exclude": ["Director", "VP", "Chief", "Head of", "Product Management Manager", "Product Marketing Manager", "Associate Product Manager", "Junior Product Manager"],
+    "semiconductor_exceptions": false,
+    "people_management": "unknown"
+  },
+  "geography": {"countries": [], "metros": [], "remote": "unknown", "relocation": "unknown", "exceptions": "review"},
+  "compensation": {"currency": "USD", "base_floor": null, "employment_types": []},
+  "work_authorization": "unknown",
+  "domains": {"prioritize": [], "adjacent": [], "exclude": []},
+  "soft_preferences": [],
+  "discovery_queries": [],
+  "workday_queries": [],
+  "freshness_days": 10,
+  "older_review_days": 30,
+  "older_review_threshold": 80,
+  "review_threshold": 70,
+  "weights": {"required": 40, "preferred": 20, "domain": 15, "trajectory": 10, "scope": 10, "company": 5},
+  "budgets": {"web_search_calls": 25, "web_fetch_calls": 40, "new_actions": 20, "company_recovery": 1, "optional_queries": 4},
+  "tools": {"email_enabled": false, "archive_email": false}
+}
