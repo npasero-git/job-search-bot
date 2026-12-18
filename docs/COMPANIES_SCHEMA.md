@@ -4,8 +4,8 @@ Use `config/companies.example.json` as a starting list. Choose employers for you
 
 Each entry has `name`, `category`, `ats`, `indeed_keywords` and `search_mode`. The keywords are optional search hints. This package has no Indeed integration.
 
-- `full` enables configured sources.
-- `signal_only` requires discovery and verification before activation.
+- `full` permits verified direct connections. With an empty `ats` list there is no board to fetch. Discovery can propose the first connection when relevant evidence appears.
+- `signal_only` is a deliberate restriction. Keep it until the user authorizes activation.
 - `manual_watch` permits exact-role or manual checks only.
 
 An empty `ats` list means coverage is unverified. Keep `active=false` on retired connections. For semiconductor product searches, users can enable `titles.semiconductor_exceptions` to consider Product Line Manager and Product Marketing Engineer at companies categorized as Semiconductor. Verify actual product ownership in each posting.

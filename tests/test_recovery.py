@@ -40,6 +40,58 @@ class RecoveryTests(unittest.TestCase):
                                        'Example', browser, 'test evidence', settings={})
         self.assertEqual(catalog.read_text(), original)
 
+    def test_source_handoff_survives_failed_save_and_checks_exact_readback(self):
+        day = '2026-01-01'
+        catalog = self.root / 'companies.json'
+        catalog.write_text(json.dumps([dict(name='Example', ats=[], search_mode='full')]))
+        action = dict(id='test-add', action='add_ats_source', company='Example', status='verified',
+                      target_skill='ats', ats_config=self.config, created_on=day, expires_on='2026-01-08')
+        def save():
+            return scout_pass.save_connection(self.root, 'test-owner', day, 'Example',
+                                              self.config, 'verified fixture', settings={})
+        def confirm(item, when=day):
+            return scout_pass.consume_source_add(self.root, 'test-owner', when, item, {})
+        with patch('scout_pass.os.replace', side_effect=OSError('write interrupted')):
+            with self.assertRaises(OSError):
+                save()
+        with self.assertRaises(ValueError):
+            confirm(action)
+        self.assertEqual(action['status'], 'verified')
+        self.assertEqual(save(), 'appended')
+        self.assertEqual(save(), 'existing_config_reverified')
+        for bad in (dict(action, company='Other'), dict(action, status='ignored'),
+                    dict(action, ats_config=dict(self.config, slug='different'))):
+            with self.assertRaises(ValueError):
+                confirm(bad)
+        with self.assertRaises(ValueError):
+            confirm(action, '2026-01-09')
+        result = confirm(action, '2026-01-02')
+        self.assertEqual((result['status'], result['consumed_on']), ('consumed', '2026-01-02'))
+        self.assertEqual(result['expires_on'], action['expires_on'])
+        self.assertEqual(len(json.loads(catalog.read_text())[0]['ats']), 1)
+
+    def test_verified_add_preserves_deliberate_search_restrictions(self):
+        catalog = self.root / 'companies.json'
+        for mode in ('signal_only', 'manual_watch', 'dormant', 'blocked', 'paused'):
+            original = json.dumps([dict(name='Example', search_mode=mode, ats=[])])
+            catalog.write_text(original)
+            with self.assertRaises(ValueError):
+                scout_pass.save_connection(self.root, 'test-owner', '2026-01-01',
+                                           'Example', self.config, 'verified fixture', settings={})
+            self.assertEqual(catalog.read_text(), original)
+
+    def test_empty_starter_sources_can_accept_verified_connections(self):
+        path = Path(__file__).resolve().parents[1] / 'config/companies.example.json'
+        companies = json.loads(path.read_text())
+        empty = [c for c in companies if not c['ats']]
+        self.assertTrue(empty)
+        self.assertTrue(all(c['search_mode'] == 'full' for c in empty))
+        self.assertFalse(list(scout_pass.connections(empty, '2026-01-01', {})))
+        (self.root / 'companies.json').write_text(json.dumps(empty))
+        result = scout_pass.save_connection(self.root, 'test-owner', '2026-01-01',
+                                             empty[0]['name'], self.config, 'verified fixture', settings={})
+        self.assertEqual(result, 'appended')
+
     def candidate(self, req, day='2026-01-01', partial=False):
         source = save_response(self.root / 'evidence', day, self.config, {'url': 'https://example.org/board?content=true'},
             {'jobs': [{'id': req, 'content': '<h2>Responsibilities</h2><p>Own the example product.</p><h2>Qualifications</h2><p>Product experience.</p>'}]})

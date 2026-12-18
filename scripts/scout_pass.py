@@ -159,6 +159,24 @@ def connections(companies, day, settings):
             yield company, config
 
 
+def consume_source_add(runtime, owner, day, action, settings):
+    """Return a queue update only after a verified source is saved and eligible."""
+    recovery.check_owner(runtime, owner)
+    if (action.get('action') != 'add_ats_source' or action.get('status') != 'verified'
+            or action.get('target_skill', 'ats') != 'ats'
+            or not (action.get('created_on') or day) <= day <= (action.get('expires_on') or '')):
+        raise ValueError('Expected a current verified ATS source action')
+    companies = json.loads((Path(runtime) / 'companies.json').read_text())
+    name = action['company'].strip().casefold()
+    routes = connections(companies, day, settings)
+    if not any(c['name'].strip().casefold() == name and cfg == action['ats_config']
+               and c.get('source_status') not in ('manual_watch', 'blocked', 'dormant', 'signal_only', 'paused')
+               for c, cfg in routes):
+        raise ValueError('Verified connection missing or ineligible on readback')
+    return dict(action, status='consumed', consumed_on=day, consumed_date=day,
+                last_attempted_on=day, attempt_count=(action.get('attempt_count') or 0) + 1)
+
+
 def source_id(company, config):
     return (config.get('board_owner') or company['name']) + '|' + ats.source_key(config)
 

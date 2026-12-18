@@ -22,7 +22,7 @@
     "indeed_keywords": [
       "albelli Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Amazon",
@@ -94,7 +94,7 @@
     "indeed_keywords": [
       "Apple Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Applied Intuition",
@@ -167,7 +167,7 @@
     "indeed_keywords": [
       "Aurora Innovation Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Autodesk",
@@ -176,7 +176,7 @@
     "indeed_keywords": [
       "Autodesk Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Avant",
@@ -185,7 +185,7 @@
     "indeed_keywords": [
       "Avant Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Baseten",
@@ -208,7 +208,7 @@
     "indeed_keywords": [
       "Benchstack AI Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Bloomberg",
@@ -217,7 +217,7 @@
     "indeed_keywords": [
       "Bloomberg Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Blue River Technology",
@@ -226,7 +226,7 @@
     "indeed_keywords": [
       "Blue River Technology Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Booking.com",
@@ -235,7 +235,7 @@
     "indeed_keywords": [
       "Booking.com Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "BrightAI",
@@ -275,7 +275,7 @@
     "indeed_keywords": [
       "Bullish Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "bunq",
@@ -284,7 +284,7 @@
     "indeed_keywords": [
       "bunq Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "C3 AI",
@@ -307,7 +307,7 @@
     "indeed_keywords": [
       "Cadence Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Cerebras",
@@ -330,7 +330,7 @@
     "indeed_keywords": [
       "Character.AI Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Charles Schwab",
@@ -339,7 +339,7 @@
     "indeed_keywords": [
       "Charles Schwab Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Cleo",
@@ -348,7 +348,7 @@
     "indeed_keywords": [
       "Cleo Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Code Metal",
@@ -385,7 +385,7 @@
     "indeed_keywords": [
       "Cohesity Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "CoreWeave",
@@ -408,7 +408,7 @@
     "indeed_keywords": [
       "Cruise Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Crusoe",
@@ -448,7 +448,7 @@
     "indeed_keywords": [
       "D.E. Shaw Group Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Databricks",
@@ -545,7 +545,7 @@
     "indeed_keywords": [
       "Docusign Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "EDB",
@@ -554,7 +554,7 @@
     "indeed_keywords": [
       "EDB Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Effective AI",
@@ -563,7 +563,7 @@
     "indeed_keywords": [
       "Effective AI Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Elastic",
@@ -572,7 +572,7 @@
     "indeed_keywords": [
       "Elastic Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Faros",
@@ -581,7 +581,7 @@
     "indeed_keywords": [
       "Faros Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Figma",
@@ -632,7 +632,7 @@
     "indeed_keywords": [
       "Fourthline Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Fujitsu",
@@ -641,7 +641,7 @@
     "indeed_keywords": [
       "Fujitsu Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "General Motors",
@@ -694,7 +694,7 @@
     "indeed_keywords": [
       "Google Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Google DeepMind",
@@ -703,7 +703,7 @@
     "indeed_keywords": [
       "Google DeepMind Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Granica",
@@ -726,7 +726,7 @@
     "indeed_keywords": [
       "Groq Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Harvey",
@@ -749,7 +749,7 @@
     "indeed_keywords": [
       "Hearth Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Hewlett Packard Enterprise",
@@ -774,7 +774,7 @@
     "indeed_keywords": [
       "Hitachi Vantara Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "HiveWatch",
@@ -783,7 +783,7 @@
     "indeed_keywords": [
       "HiveWatch Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Hopper",
@@ -792,7 +792,7 @@
     "indeed_keywords": [
       "Hopper Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Hostaway",
@@ -801,7 +801,7 @@
     "indeed_keywords": [
       "Hostaway Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Hyarchis",
@@ -810,7 +810,7 @@
     "indeed_keywords": [
       "Hyarchis Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "IBM",
@@ -819,7 +819,7 @@
     "indeed_keywords": [
       "IBM Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Inflection AI",
@@ -828,7 +828,7 @@
     "indeed_keywords": [
       "Inflection AI Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Instacart",
@@ -837,7 +837,7 @@
     "indeed_keywords": [
       "Instacart Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Intel",
@@ -863,7 +863,7 @@
     "indeed_keywords": [
       "Intuit Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Jack & Jill",
@@ -872,7 +872,7 @@
     "indeed_keywords": [
       "Jack & Jill Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Jerry",
@@ -895,7 +895,7 @@
     "indeed_keywords": [
       "JetBrains Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Joblet-AI",
@@ -904,7 +904,7 @@
     "indeed_keywords": [
       "Joblet-AI Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Kodiak Robotics",
@@ -927,7 +927,7 @@
     "indeed_keywords": [
       "Ladders Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Lambda",
@@ -964,7 +964,7 @@
     "indeed_keywords": [
       "Lazard Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Lightning AI",
@@ -1001,7 +1001,7 @@
     "indeed_keywords": [
       "Luma Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "MarvelX AI",
@@ -1010,7 +1010,7 @@
     "indeed_keywords": [
       "MarvelX AI Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Maven",
@@ -1019,7 +1019,7 @@
     "indeed_keywords": [
       "Maven Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Meta",
@@ -1028,7 +1028,7 @@
     "indeed_keywords": [
       "Meta Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Microsoft",
@@ -1037,7 +1037,7 @@
     "indeed_keywords": [
       "Microsoft Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "MinIO",
@@ -1060,7 +1060,7 @@
     "indeed_keywords": [
       "Mirantis Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Mistral",
@@ -1097,7 +1097,7 @@
     "indeed_keywords": [
       "Mobileye Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Momentive Software",
@@ -1106,7 +1106,7 @@
     "indeed_keywords": [
       "Momentive Software Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "NetApp",
@@ -1115,7 +1115,7 @@
     "indeed_keywords": [
       "NetApp Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Netflix",
@@ -1124,7 +1124,7 @@
     "indeed_keywords": [
       "Netflix Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Nexthop AI",
@@ -1133,7 +1133,7 @@
     "indeed_keywords": [
       "Nexthop AI Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Nooks",
@@ -1156,7 +1156,7 @@
     "indeed_keywords": [
       "Notion Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Nscale",
@@ -1209,7 +1209,7 @@
     "indeed_keywords": [
       "Nutanix Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "NVIDIA",
@@ -1235,7 +1235,7 @@
     "indeed_keywords": [
       "NVIDIA AI Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Ocho",
@@ -1244,7 +1244,7 @@
     "indeed_keywords": [
       "Ocho Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "OpenAI",
@@ -1267,7 +1267,7 @@
     "indeed_keywords": [
       "Otter Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "PayPal",
@@ -1276,7 +1276,7 @@
     "indeed_keywords": [
       "PayPal Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Pendo",
@@ -1285,7 +1285,7 @@
     "indeed_keywords": [
       "Pendo Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Perplexity",
@@ -1322,7 +1322,7 @@
     "indeed_keywords": [
       "Prophet Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Qualcomm",
@@ -1349,7 +1349,7 @@
     "indeed_keywords": [
       "Radical AI Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Reddit, Inc.",
@@ -1358,7 +1358,7 @@
     "indeed_keywords": [
       "Reddit, Inc. Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Reforge",
@@ -1367,7 +1367,7 @@
     "indeed_keywords": [
       "Reforge Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Replit",
@@ -1462,7 +1462,7 @@
     "indeed_keywords": [
       "SAP Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Saronic",
@@ -1499,7 +1499,7 @@
     "indeed_keywords": [
       "Shamrock AI Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Shield AI",
@@ -1522,7 +1522,7 @@
     "indeed_keywords": [
       "Simular Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Skild AI",
@@ -1531,7 +1531,7 @@
     "indeed_keywords": [
       "Skild AI Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Skydio",
@@ -1554,7 +1554,7 @@
     "indeed_keywords": [
       "Smartsheet Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Snowflake",
@@ -1563,7 +1563,7 @@
     "indeed_keywords": [
       "Snowflake Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Storio group",
@@ -1572,7 +1572,7 @@
     "indeed_keywords": [
       "Storio group Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Stripe",
@@ -1595,7 +1595,7 @@
     "indeed_keywords": [
       "Studocu Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Superhuman",
@@ -1604,7 +1604,7 @@
     "indeed_keywords": [
       "Superhuman Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Supermicro",
@@ -1631,7 +1631,7 @@
     "indeed_keywords": [
       "SurveyMonkey Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Tesla Autopilot",
@@ -1640,7 +1640,7 @@
     "indeed_keywords": [
       "Tesla Autopilot Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "TikTok",
@@ -1649,7 +1649,7 @@
     "indeed_keywords": [
       "TikTok Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Together AI",
@@ -1686,7 +1686,7 @@
     "indeed_keywords": [
       "Typeface Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Uber",
@@ -1695,7 +1695,7 @@
     "indeed_keywords": [
       "Uber Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Unframe",
@@ -1704,7 +1704,7 @@
     "indeed_keywords": [
       "Unframe Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Viktor",
@@ -1713,7 +1713,7 @@
     "indeed_keywords": [
       "Viktor Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Vultr",
@@ -1764,7 +1764,7 @@
     "indeed_keywords": [
       "WeRide Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Workiva",
@@ -1773,7 +1773,7 @@
     "indeed_keywords": [
       "Workiva Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "WP Engine",
@@ -1782,7 +1782,7 @@
     "indeed_keywords": [
       "WP Engine Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Writer",
@@ -1791,7 +1791,7 @@
     "indeed_keywords": [
       "Writer Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "X, The Moonshot Factory",
@@ -1800,7 +1800,7 @@
     "indeed_keywords": [
       "X, The Moonshot Factory Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "xAI",
@@ -1826,7 +1826,7 @@
     "indeed_keywords": [
       "Yahoo Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "You.com",
@@ -1835,7 +1835,7 @@
     "indeed_keywords": [
       "You.com Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Zapier",
@@ -1844,7 +1844,7 @@
     "indeed_keywords": [
       "Zapier Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Zillow",
@@ -1853,7 +1853,7 @@
     "indeed_keywords": [
       "Zillow Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Zip",
@@ -1862,7 +1862,7 @@
     "indeed_keywords": [
       "Zip Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Zoox",
@@ -1885,7 +1885,7 @@
     "indeed_keywords": [
       "Fermi AI Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Tremendous",
@@ -3553,7 +3553,7 @@
     "indeed_keywords": [
       "HP Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Tektronix",
@@ -3562,7 +3562,7 @@
     "indeed_keywords": [
       "Tektronix Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Daimler Truck North America",
@@ -3571,7 +3571,7 @@
     "indeed_keywords": [
       "Daimler Truck North America Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Precision Castparts",
@@ -3580,7 +3580,7 @@
     "indeed_keywords": [
       "Precision Castparts Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "eBay",
@@ -3589,7 +3589,7 @@
     "indeed_keywords": [
       "eBay Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "CDK Global",
@@ -3598,7 +3598,7 @@
     "indeed_keywords": [
       "CDK Global Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "New Relic",
@@ -3607,7 +3607,7 @@
     "indeed_keywords": [
       "New Relic Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Columbia Sportswear",
@@ -3616,7 +3616,7 @@
     "indeed_keywords": [
       "Columbia Sportswear Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "adidas",
@@ -3625,7 +3625,7 @@
     "indeed_keywords": [
       "adidas Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "On",
@@ -3651,7 +3651,7 @@
     "indeed_keywords": [
       "Kaiser Permanente Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Providence",
@@ -3660,7 +3660,7 @@
     "indeed_keywords": [
       "Providence Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Cambia Health Solutions",
@@ -3669,7 +3669,7 @@
     "indeed_keywords": [
       "Cambia Health Solutions Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "The Standard",
@@ -3678,7 +3678,7 @@
     "indeed_keywords": [
       "The Standard Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Portland General Electric",
@@ -3687,7 +3687,7 @@
     "indeed_keywords": [
       "Portland General Electric Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "PacifiCorp",
@@ -3696,7 +3696,7 @@
     "indeed_keywords": [
       "PacifiCorp Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "U.S. Bank",
@@ -3705,7 +3705,7 @@
     "indeed_keywords": [
       "U.S. Bank Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Kroger/Fred Meyer",
@@ -3714,7 +3714,7 @@
     "indeed_keywords": [
       "Kroger/Fred Meyer Product Manager"
     ],
-    "search_mode": "signal_only"
+    "search_mode": "full"
   },
   {
     "name": "Crux AI",
